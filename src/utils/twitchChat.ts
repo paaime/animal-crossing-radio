@@ -6,7 +6,8 @@ export interface ITwitchChatMessage {
   username: string;
   text: string;
   emotes?: IChatEmote[];
-isModerator: boolean;
+  isModerator: boolean;
+  isVip: boolean;
 }
 
 export type ChatStatus = 'connecting' | 'connected' | 'disconnected';
@@ -179,6 +180,7 @@ export function parsePrivmsg(line: string): ITwitchChatMessage | null {
   const emotes = parseEmotesTag(tags['emotes'], text);
   const isModerator =
     tags['mod'] === '1' || Boolean(tags['badges']?.includes('broadcaster/'));
+  const isVip = 'vip' in tags || Boolean(tags['badges']?.includes('vip/'));
 
-  return { userId, username, text, emotes, isModerator };
+  return { userId, username, text, emotes, isModerator, isVip };
 }

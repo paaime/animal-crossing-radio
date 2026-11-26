@@ -2502,6 +2502,10 @@ export const albums: IAlbum[] = [
         duration: '1:50',
         name: 'Working For Tom Nook',
       },
+      {
+        duration: '1:36',
+        name: 'Player Select (K.K. Slider)',
+      },
     ],
   },
   {

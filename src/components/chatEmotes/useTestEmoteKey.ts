@@ -39,6 +39,7 @@ export function useTestEmoteKey(): void {
         text: emotes.map((emote) => emote.name).join(' '),
         emotes,
         isModerator: false,
+        isVip: false,
       });
     };
 

@@ -9,7 +9,7 @@ import {
   pickPollCandidates,
 } from '@/utils/pollCandidates';
 
-const SKIP_COMMAND = /^!skip\b/i;
+const SKIP_COMMAND = /^(?:!skip|maddya8ACTUALLY)\b/i;
 const SKIP_COOLDOWN_MS = 5_000;
 
 interface UseLivePollArgs {
@@ -104,8 +104,8 @@ export function useLivePoll({
     if (!isLive) return;
     let lastSkipAt = 0;
 
-    return subscribeToChat(TWITCH_CHANNEL, ({ text, isModerator }) => {
-      if (!isModerator || !SKIP_COMMAND.test(text.trim())) return;
+    return subscribeToChat(TWITCH_CHANNEL, ({ text, isModerator, isVip }) => {
+      if (!(isModerator || isVip) || !SKIP_COMMAND.test(text.trim())) return;
       if (Date.now() - lastSkipAt < SKIP_COOLDOWN_MS) return;
       lastSkipAt = Date.now();
       onSongEndRef.current();

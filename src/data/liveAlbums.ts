@@ -329,6 +329,26 @@ export const liveAlbums: ILiveAlbum[] = [
         duration: '3:44',
         name: 'Tortimer Island - Lobby (Nighttime)',
       },
+      {
+        duration: '2:27',
+        name: 'Happy Home Showcase',
+      },
+      {
+        duration: '1:09',
+        name: 'Igloo',
+      },
+      {
+        duration: '1:25',
+        name: 'Re-Tail',
+      },
+      {
+        duration: '2:32',
+        name: 'Toy Day (Christmas)',
+      },
+      {
+        duration: '2:19',
+        name: 'Town Tree',
+      },
     ],
   },
   {
@@ -475,6 +495,22 @@ export const liveAlbums: ILiveAlbum[] = [
       {
         duration: '1:23',
         name: 'The Roost',
+      },
+      {
+        duration: '1:18',
+        name: 'GracieGrace',
+      },
+      {
+        duration: '1:57',
+        name: 'Marquee',
+      },
+      {
+        duration: '0:50',
+        name: "Rover's Introduction",
+      },
+      {
+        duration: '0:43',
+        name: 'Attic',
       },
     ],
   },
@@ -627,6 +663,10 @@ export const liveAlbums: ILiveAlbum[] = [
         duration: '1:50',
         name: 'Working For Tom Nook',
       },
+      {
+        duration: '1:36',
+        name: 'Player Select (K.K. Slider)',
+      },
     ],
   },
   {
@@ -641,6 +681,10 @@ export const liveAlbums: ILiveAlbum[] = [
       {
         duration: '1:27',
         name: 'Agency Usually',
+      },
+      {
+        duration: '2:08',
+        name: 'Staffroll',
       },
     ],
   },
@@ -663,6 +707,14 @@ export const liveAlbums: ILiveAlbum[] = [
       {
         duration: '1:06',
         name: 'Main Theme',
+      },
+      {
+        duration: '1:14',
+        name: 'Morning',
+      },
+      {
+        duration: '1:48',
+        name: 'Noon',
       },
     ],
   },
