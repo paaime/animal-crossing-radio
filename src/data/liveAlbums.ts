@@ -4,7 +4,7 @@ export const liveAlbums: ILiveAlbum[] = [
   {
     name: 'New Horizons',
     platform: 'Switch',
-    share: 18,
+    share: 17,
     sounds: [
       {
         duration: '3:10',
@@ -167,7 +167,7 @@ export const liveAlbums: ILiveAlbum[] = [
   {
     name: 'New Leaf',
     platform: '3DS',
-    share: 31,
+    share: 30,
     sounds: [
       {
         duration: '2:06',
@@ -354,7 +354,7 @@ export const liveAlbums: ILiveAlbum[] = [
   {
     name: 'City Folk',
     platform: 'Wii',
-    share: 28,
+    share: 27,
     sounds: [
       {
         duration: '2:07',
@@ -672,7 +672,7 @@ export const liveAlbums: ILiveAlbum[] = [
   {
     name: 'Happy Home Designer',
     platform: '3DS',
-    share: 2,
+    share: 3,
     sounds: [
       {
         duration: '1:40',
@@ -702,7 +702,7 @@ export const liveAlbums: ILiveAlbum[] = [
   {
     name: 'Pocket Camp',
     platform: 'Mobile',
-    share: 1,
+    share: 3,
     sounds: [
       {
         duration: '1:06',
@@ -739,8 +739,8 @@ export const liveAlbums: ILiveAlbum[] = [
         name: 'Main Theme',
       },
       {
-        duration: '1:48',
-        name: "Margie's Cherry Pie",
+        duration: '1:07',
+        name: 'Memories of K.K. Bossa',
       },
       {
         duration: '0:54',
