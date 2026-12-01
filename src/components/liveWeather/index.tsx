@@ -12,9 +12,21 @@ const TINTS: Record<WeatherKind, string> = {
 
 const TINT_KINDS = Object.keys(TINTS) as WeatherKind[];
 
+const TRACK_WEATHER: Record<string, WeatherKind> = {
+  'Toy Day - Toy Day with Jingle': 'snow',
+  'Toy Day (Christmas)': 'snow',
+  Igloo: 'snow',
+  'Winter Festival': 'snow',
+  'New Years Event - New Years Eve! Midnight': 'snow',
+  'Happy New Year!': 'snow',
+  "New Year's Day": 'snow',
+  "New Year's Party": 'snow',
+  'Rainy Day': 'rain',
+};
+
 export default function LiveWeather() {
   const trackName = useMusicStore((state) => state.music.name);
-  const weather = getTrackWeather(trackName);
+  const weather = TRACK_WEATHER[trackName] ?? getTrackWeather(trackName);
   const canvasRef = useWeatherCanvas(weather);
 
   return (
