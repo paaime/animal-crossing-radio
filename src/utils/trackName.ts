@@ -42,6 +42,12 @@ const encodePathSegment = (segment: string): string =>
 export const soundUrl = (album: string, track: string) =>
   `/sounds/${encodePathSegment(album)}/${encodePathSegment(track)}.mp3`;
 
+// Both K.K. albums share one cover folder.
+export const artworkUrl = (album: string, track: string) =>
+  album === 'K.K. Slider' || album === 'K.K. Slider Live'
+    ? `/img/artworks/${encodePathSegment('K.K. Slider')}/covers/${encodePathSegment(track)}.webp`
+    : `/img/artworks/${encodePathSegment(album)}/512x512.png`;
+
 export const getTrackWeather = (trackName: string): TrackWeather => {
   if (trackName.includes(RAIN_SUFFIX.trim())) return 'rain';
   if (trackName.includes(SNOW_SUFFIX.trim())) return 'snow';

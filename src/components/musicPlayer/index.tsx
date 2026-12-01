@@ -17,6 +17,7 @@ import { useLivePoll } from '@/hooks/useLivePoll';
 import { useAudioMonitor } from '@/hooks/useAudioMonitor';
 import DebugOverlay from '../debugOverlay';
 import { SOCIAL_LINKS } from '@/config/site';
+import { artworkUrl } from '@/utils/trackName';
 
 export default function MusicPlayer({ isLive }: { isLive: boolean }) {
   const {
@@ -189,14 +190,8 @@ export default function MusicPlayer({ isLive }: { isLive: boolean }) {
       album: 'Animal Crossing Radio',
       artwork: [
         {
-          src: `img/artworks/${music.album}/192x192.png`,
-          sizes: '192x192',
-          type: 'image/png',
-        },
-        {
-          src: `img/artworks/${music.album}/512x512.png`,
+          src: artworkUrl(music.album, music.name),
           sizes: '512x512',
-          type: 'image/png',
         },
       ],
     });

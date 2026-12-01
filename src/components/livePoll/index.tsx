@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import Image from 'next/image';
 import { AnimatePresence, motion } from 'framer-motion';
 import { usePollStore } from '@/stores/poll';
+import { artworkUrl } from '@/utils/trackName';
 
 function formatCountdown(msRemaining: number): string {
   const total = Math.max(0, Math.floor(msRemaining / 1000));
@@ -94,7 +95,7 @@ export default function LivePoll() {
                         {index + 1}
                       </span>
                       <Image
-                        src={`/img/artworks/${candidate.album}/512x512.png`}
+                        src={artworkUrl(candidate.album, candidate.name)}
                         alt={candidate.album}
                         width={60}
                         height={60}

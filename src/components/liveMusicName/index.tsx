@@ -3,6 +3,7 @@ import { useMusicStore } from '@/stores/music';
 import { NextMode } from '@/types/Enum';
 import Image from 'next/image';
 import { AnimatePresence, motion } from 'framer-motion';
+import { artworkUrl } from '@/utils/trackName';
 
 export default function LiveMusicName({
   handleNext,
@@ -47,7 +48,7 @@ export default function LiveMusicName({
         onClick={startLive}
       >
         <Image
-          src={`/img/artworks/${music.album}/512x512.png`}
+          src={artworkUrl(music.album, music.name)}
           alt={music.name}
           width={120}
           height={120}
